@@ -198,6 +198,10 @@
               "target": "Package",
               "version": "[8.9.0, )"
             },
+            "Microsoft.VisualStudio.Azure.Containers.Tools.Targets": {
+              "target": "Package",
+              "version": "[1.22.1-Preview.1, )"
+            },
             "MongoDB.Bson": {
               "target": "Package",
               "version": "[3.4.0, )"

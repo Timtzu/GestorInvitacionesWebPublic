@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("b3e297bd-71aa-4671-aedb-89e2ec77d841")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("InvitacionesWeb")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+608bad212fde03f626ad91254562ff28af41ce4d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+abe30b61d828bea6b52d47f4403eb0a63b2e9378")]
 [assembly: System.Reflection.AssemblyProductAttribute("InvitacionesWeb")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InvitacionesWeb")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
