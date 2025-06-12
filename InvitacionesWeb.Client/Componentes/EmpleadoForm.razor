@@ -1,0 +1,129 @@
+﻿@using System.ComponentModel.DataAnnotations
+@using System.Text.Json
+@inject DataService DataService
+@inject ProcesamientoService PS
+@inject ErrorService ES
+@inject FormService FormService
+
+<EditForm Model="@empleado" OnValidSubmit="HandleValidSubmit" syle="padding:10px">
+    <DataAnnotationsValidator />
+    <div class="form-group">
+        <label for="nombre">Nombre</label>
+        <InputText id="nombre" class="form-control" @bind-Value="empleado.Nombre" />
+        <ValidationMessage For="@(() => empleado.Nombre)" />
+    </div>
+
+    <div class="form-group">
+        <label for="puesto">Puesto</label>
+        <InputText id="puesto" class="form-control" @bind-Value="empleado.Puesto" />
+        <ValidationMessage For="@(() => empleado.Puesto)" />
+    </div>
+
+    <div class="form-group">
+        <label for="area">Área</label>
+        <InputSelect id="area" class="form-control" @bind-Value="empleado.Area">
+            <option value="">Seleccione un área</option>
+            @foreach (var area in areas)
+            {
+                <option value="@area">@area</option>
+            }
+        </InputSelect>
+    </div>
+
+    <div class="form-group">
+        <label for="activo">Activo</label>
+        <InputRadioGroup @bind-Value="empleado.Activo">
+            <InputRadio Value="true" /> Sí
+            <InputRadio Value="false" /> No
+        </InputRadioGroup>
+    </div>
+
+    <div class="form-group">
+        <label for="fechaIngreso">Fecha de Ingreso</label>
+        <InputDate id="fechaIngreso" class="form-control" @bind-Value="empleado.FechaIngreso" />
+        <ValidationMessage For="@(() => empleado.FechaIngreso)" />
+    </div>
+
+    <div class="form-group">
+        <label for="fechaEgreso">Fecha de Egreso</label>
+        <InputDate id="fechaEgreso" class="form-control" @bind-Value="empleado.FechaEgreso" />
+    </div>
+
+    <div class="form-group">
+        <label for="contacto">No. de Telefono</label>
+        <InputText id="contacto" type="phone" class="form-control" @bind-Value="empleado.Contacto" />
+        <ValidationMessage For="@(() => empleado.Contacto)" />
+    </div>
+
+    <div class="form-group">
+        <label for="comentarios">Comentarios</label>
+        <InputTextArea id="comentarios" class="form-control" @bind-Value="empleado.Comentarios" />
+    </div>
+
+
+    <div class="form-group">
+        <label for="imagen">Imagen</label>
+        <InputFile id="imagen" OnChange="HandleFileSelected" />
+    </div>
+
+    <div class="modal-actions" style="padding:15px">
+        <button type="submit" class="btn btn-primary">Guardar</button>
+        <button type="button" class="btn btn-secondary" @onclick="() => FormService.HideModal()">Cancelar</button>
+    </div>
+</EditForm>
+
+@code {
+    [Parameter]
+    public Empleado empleado { get; set; } = new Empleado();
+    [Parameter]
+    public bool updateContition { get; set; } = false;
+
+    private IBrowserFile? selectedFile;
+    private List<string> areas = new() { "Producción", "Calidad", "RRHH" };
+
+
+
+    private void HandleFileSelected(InputFileChangeEventArgs e)
+    {
+        selectedFile = e.File;
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        PS.Show("Guardando empleado...");
+        if (!updateContition)
+        {
+            var (success, error) = await DataService.SaveEmpleadoAsync(empleado, selectedFile);
+            if (success)
+            {
+                FormService.HideModal();
+                PS.Hide();
+            }
+            else
+            {
+                PS.Hide();
+                ES.Show($"Error al guardar Empleado: {error}");
+
+            }
+
+        }
+        else
+        {
+            var (successData, successImage, error) = await DataService.UpdateEmpledoAsync(empleado, selectedFile);
+
+            if (successData && successImage)
+            {
+                FormService.HideModal();
+                PS.Hide();
+            }
+            else
+            {
+                PS.Hide();
+                ES.Show($"Error al actualizar la inforamacion o imagen: {error}");
+            }
+           
+        }
+
+     
+    }
+}

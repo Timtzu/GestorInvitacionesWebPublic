@@ -1,0 +1,153 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = browser
+build_property.RootNamespace = InvitacionesWeb.Client
+build_property.RootNamespace = InvitacionesWeb.Client
+build_property.ProjectDir = C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = false
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/buttons/Addbtn.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcYnV0dG9uc1xBZGRidG4ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/buttons/AddCustombtn.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcYnV0dG9uc1xBZGRDdXN0b21idG4ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/buttons/Searchbtn.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcYnV0dG9uc1xTZWFyY2hidG4ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/ClienteCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcQ2xpZW50ZUNhcmQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/ClienteForm.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcQ2xpZW50ZUZvcm0ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/EjempleForm.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcRWplbXBsZUZvcm0ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/EmpleadoCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcRW1wbGVhZG9DYXJkLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/EmpleadoForm.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcRW1wbGVhZG9Gb3JtLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/EntityCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcRW50aXR5Q2FyZC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/EntityListPage.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcRW50aXR5TGlzdFBhZ2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/InvitacionCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcSW52aXRhY2lvbkNhcmQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/InvitacionForm.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcSW52aXRhY2lvbkZvcm0ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/Modals/Detalles.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcTW9kYWxzXERldGFsbGVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/Modals/FormBase.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcTW9kYWxzXEZvcm1CYXNlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/Modals/OnError.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcTW9kYWxzXE9uRXJyb3IucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/Modals/ProcessingModal.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcTW9kYWxzXFByb2Nlc3NpbmdNb2RhbC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/UsuarioCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcVXN1YXJpb0NhcmQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Componentes/UsuarioForm.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50ZXNcVXN1YXJpb0Zvcm0ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Layout/Feature.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XEZlYXR1cmUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Layout/NoLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE5vTGF5b3V0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Pages/Clientes.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2xpZW50ZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Pages/Empleados.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRW1wbGVhZG9zLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Pages/Invitaciones.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW52aXRhY2lvbmVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Pages/Temp/Gestion.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGVtcFxHZXN0aW9uLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Pages/Usuarios.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXN1YXJpb3MucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Um91dGVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-cxq9yy8ysy
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = TGF5b3V0XE5hdk1lbnUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-gc1fqihwk0
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSG9tZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-4iwsuvr5x1
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Pages/Login.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9naW4ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-tnndjppe7v
+
+[C:/Users/erick/source/repos/InvitacionesWeb/InvitacionesWeb.Client/Pages/Plantillas2.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUGxhbnRpbGxhczIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-7dvwt0n1xo

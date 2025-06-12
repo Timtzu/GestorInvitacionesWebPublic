@@ -1,0 +1,123 @@
+﻿@page "/"
+@layout NoLayout
+@using Microsoft.AspNetCore.Components.Web
+@using System.Text.Json
+@inject NavigationManager Navigation
+@inject HttpClient Http
+@inject CustomAuthStateProvider AuthStateProvider
+
+<div class="container">
+    <div class="logo-container">
+        <img src="img/logo.png" alt="App Logo">
+    </div>
+
+    <form @onsubmit="HandleLogin">
+        
+        <div class="form-group">
+            <label for="username">Username or Email</label>
+            <input disabled="@(render)" type="text" id="username" class="form-control" @bind="loginModel.Username" autocomplete="username" required />
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <div class="password-wrapper">
+                <input disabled="@(render)" type="@(showPassword ? "text" : "password")" id="password" class="form-control" @bind="loginModel.Password" autocomplete="current-password" spellcheck="false" required />
+                <button  type="button" class="btn btn-secondary toggle-password" @onclick="TogglePasswordVisibility">
+                    <span class="icon @(showPassword ? "dashicons-hidden" : "dashicons-visibility")" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="form-check">
+            <input  type="checkbox" id="rememberMe" class="form-check-input" @bind="loginModel.RememberMe" />
+            <label for="rememberMe" class="form-check-label">recordar contraseña</label>
+        </div>
+
+        <div class="form-group">
+            <button disabled="@(render)" type="submit" class="btn btn-primary btn-large">Login</button>
+        </div>
+
+        @if (!string.IsNullOrEmpty(errorMessage))
+        {
+            <div class="alert alert-danger">@errorMessage</div>
+        }
+    </form>
+</div>
+
+@code {
+    private bool render;
+    protected override void OnInitialized()
+    {
+        render = !RendererInfo.IsInteractive;
+
+    }
+    private LoginModel loginModel = new();
+    private bool showPassword = false;
+    private string? errorMessage;
+
+
+    // Model for API response
+    private class LoginResponse
+    {
+        [System.Text.Json.Serialization.JsonPropertyName("token")]
+        public string Token { get; set; } = string.Empty;
+    }
+
+    private void TogglePasswordVisibility()
+    {
+        showPassword = !showPassword;
+    }
+
+    private async Task HandleLogin()
+    {
+        try
+        {
+            // Prepare login data
+            var loginData = new
+            {
+                Username = loginModel.Username,
+                Password = loginModel.Password
+            };
+
+            // Send request to API
+            var response = await Http.PostAsJsonAsync($"{Navigation.BaseUri}api/Auth/login", loginData);
+            if (!response.IsSuccessStatusCode)
+            {
+                errorMessage = await response.Content.ReadAsStringAsync();
+                return;
+            }
+            
+            
+            // Log raw response for debugging
+            var rawResponse = await response.Content.ReadAsStringAsync();
+
+            // Deserialize response
+            var options = new JsonSerializerOptions
+            {
+                PropertyNameCaseInsensitive = true
+            };
+            var result = await response.Content.ReadFromJsonAsync<LoginResponse>(options);
+            var token = result?.Token;
+
+            if (string.IsNullOrEmpty(token))
+            {
+                errorMessage = "No token received from the API. Check the API response structure.";
+                return;
+            }
+            Console.WriteLine("AQUI APUNTO DE EJECUTAR XD");
+            await AuthStateProvider.RefreshAuthenticationStateAsync();
+            // Redirect to Home (cookie is set by the server-side API)
+            Navigation.NavigateTo("/InvitacionesWeb");
+        }
+        catch (JsonException ex)
+        {
+            errorMessage = $"Failed to deserialize API response: {ex.Message}";
+            Console.WriteLine($"Deserialization Error: {ex}");
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"An error occurred: {ex.Message}";
+            Console.WriteLine($"General Error: {ex}");
+        }
+    }
+}

@@ -1,0 +1,40 @@
+﻿@using System.ComponentModel.DataAnnotations
+
+<EditForm Model="@itemModel" OnValidSubmit="HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <div class="form-group">
+        <label for="itemName">Item Name</label>
+        <InputText id="itemName" class="form-control" @bind-Value="itemModel.Name" />
+        <ValidationMessage For="@(() => itemModel.Name)" />
+    </div>
+    <div class="form-group">
+        <label for="itemDescription">Description</label>
+        <InputTextArea id="itemDescription" class="form-control" @bind-Value="itemModel.Description" />
+        <ValidationMessage For="@(() => itemModel.Description)" />
+    </div>
+    <div class="modal-actions">
+        <button type="submit" class="btn btn-primary">Save</button>
+        <button type="button" class="btn btn-secondary" @onclick="() => CloseModal.InvokeAsync()">Cancel</button>
+    </div>
+</EditForm>
+
+@code {
+    private ItemModel itemModel = new ItemModel();
+    public class ItemModel
+    {
+        [Required]
+        public string Name { get; set; } = string.Empty;
+
+        public string Description { get; set; } = string.Empty;
+    }
+
+    [Parameter]
+    public EventCallback CloseModal { get; set; }
+    
+
+    private void HandleValidSubmit()
+    {
+        // Handle form submission (e.g., save to database)
+        CloseModal.InvokeAsync();
+    }
+}

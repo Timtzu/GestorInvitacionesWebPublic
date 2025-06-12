@@ -1,0 +1,54 @@
+﻿@page "/InvitacionesWeb"
+@using System.Text.Json
+@inject NavigationManager Navigation
+@inject HttpClient Http
+@attribute [StreamRendering]
+@inject DataService DataService;
+@attribute [Authorize]
+
+
+<Addbtn Form="invitacionForm"/>
+<Searchbtn OnSearch="Searching" OnClose="OnClose" />
+
+
+@if (!string.IsNullOrEmpty(errorMessage))
+{
+    <div class="alert alert-danger">@errorMessage</div>
+}
+
+@if (DataService.Invitaciones.Count == 0)
+{
+    <p>No hay invitaciones web registadas</p>
+}
+else
+{
+    <EntityListPage T="InvitacionWeb" Entities="@listaInvitaciones" CardComponentType="typeof(InvitacionCard)" />
+}
+
+@code {
+    private string? errorMessage;
+
+
+    private RenderFragment invitacionForm => @<InvitacionForm/>;
+    private List<InvitacionWeb> listaInvitaciones = new List<InvitacionWeb>();
+    protected override async Task OnInitializedAsync()
+    {
+        listaInvitaciones = DataService.Invitaciones;
+    }
+
+
+    public void Searching(string input)
+    {
+        listaInvitaciones = DataService.Invitaciones
+           .Where(i => Utils.RemoveDiacritics(i.Nombre).Contains(input, StringComparison.OrdinalIgnoreCase) /*||
+                        c.NumeroTelefono.Contains(input, StringComparison.OrdinalIgnoreCase) ||
+                        c.Correo.Contains(input, StringComparison.OrdinalIgnoreCase)*/)
+           .ToList();
+        StateHasChanged();
+    }
+    public void OnClose()
+    {
+        listaInvitaciones = DataService.Invitaciones;
+        StateHasChanged();
+    }
+}

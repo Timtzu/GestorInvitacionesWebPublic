@@ -1,0 +1,55 @@
+﻿@page "/clientes"
+@using System.Text.Json
+@inject DataService DataService
+@attribute [StreamRendering]
+@attribute [Authorize]
+
+<div>
+    <Addbtn Form="@clienteForm" />
+    <Searchbtn OnSearch="Searching" OnClose="OnClose" />
+</div>
+
+
+@if (!string.IsNullOrEmpty(errorMessage))
+{
+    <div class="alert alert-danger">@errorMessage</div>
+}
+
+@if (DataService.Clientes.Count == 0)
+{
+    <p>No invitations found.</p>
+}
+   
+else
+{
+
+    <EntityListPage T="Cliente" Entities="@listaClientes" CardComponentType="typeof(ClienteCard)" />
+}
+
+@code {
+    private string? errorMessage;
+    private RenderFragment clienteForm => @<ClienteForm />;
+
+    private List<Cliente> listaClientes = new List<Cliente>();
+    protected override async Task OnInitializedAsync()
+    {
+        listaClientes = DataService.Clientes;
+    }
+    
+
+    public void Searching(string input)
+    {
+         listaClientes = DataService.Clientes
+            .Where(c => Utils.RemoveDiacritics(c.Nombre).Contains(input, StringComparison.OrdinalIgnoreCase) /*||
+                        c.NumeroTelefono.Contains(input, StringComparison.OrdinalIgnoreCase) ||
+                        c.Correo.Contains(input, StringComparison.OrdinalIgnoreCase)*/)
+            .ToList();
+         StateHasChanged();
+    }
+    public void OnClose()
+    {
+        listaClientes = DataService.Clientes;
+        StateHasChanged();
+    }
+
+}

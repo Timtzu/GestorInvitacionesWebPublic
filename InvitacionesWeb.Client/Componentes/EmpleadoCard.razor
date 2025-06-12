@@ -1,0 +1,61 @@
+﻿@inject DetallesService detallesService
+@inject DataService dataService
+@inject ErrorService errorService
+@inject ProcesamientoService PS
+@inject FormService FormService
+
+<EntityCard T="Empleado"
+            Entity="@Entity"
+            GetImageID="@(emp => emp.ImagenId)"
+            IsOnline="@(emp => emp.Activo)"
+            OnButtonClick="verDetallesEmpleado">
+    <DataSection Context="emp">
+        <div>
+            <h4>@emp.Nombre</h4>
+            <p><strong>Puesto:</strong> @emp.Puesto</p>
+            <p><strong>Area: </strong> @emp.Area</p>
+            @if (emp.FechaIngreso != DateTime.MinValue)
+            {
+                <p><strong>Fecha de Ingreso:</strong> @emp.FechaIngreso.ToString("d")</p>
+            }
+            @if (emp.FechaEgreso != DateTime.MinValue)
+            {
+                <p><strong>Fecha de Egreso:</strong> @emp.FechaEgreso.ToString("d")</p>
+            }
+            else
+            {
+                <p><strong>Actualmente laborando: </strong> @(emp.Activo ? "Si" : "No")</p>
+            }
+            <p><strong>Contacto:</strong> @emp.Contacto</p>
+        </div>
+    </DataSection>
+</EntityCard>
+
+@code {
+    [Parameter] public Empleado? Entity { get; set; }
+    private RenderFragment empleadoForm => @<EmpleadoForm empleado=Entity updateContition=true />;
+    private void verDetallesEmpleado()
+    {
+        detallesService.Show(Entity!.ToString(), "Empleados", EventCallback.Factory.Create(this, eliminarEmpleado), EventCallback.Factory.Create(this, actualizarEmpelado));
+    }
+    private async Task eliminarEmpleado()
+    {
+        detallesService.Hide();
+        PS.Show("Eliminando Empleado");
+        var (succes, mensaje) = await dataService.EliminarEmpleado(Entity!);
+        if (!succes)
+        {
+            PS.Hide();
+            errorService.Show(mensaje!);
+        }
+        PS.Hide();
+        await Task.CompletedTask; // EventCallback requires async
+
+    }
+    private async Task actualizarEmpelado()
+    {
+        detallesService.Hide();
+        FormService.ShowModal(empleadoForm);
+        await Task.CompletedTask;
+    }
+}

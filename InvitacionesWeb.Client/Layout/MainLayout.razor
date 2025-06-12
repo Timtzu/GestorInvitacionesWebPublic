@@ -1,0 +1,52 @@
+﻿@inherits LayoutComponentBase
+@using InvitacionesWeb.Client.Componentes.Modals
+@using Microsoft.AspNetCore.Components.Authorization
+@inject DataService DataService
+
+<CascadingAuthenticationState>
+<div class="page">
+    <div class="sidebar">
+        <NavMenu />
+    </div>
+    
+
+    <main>
+        <div class="top-row px-4">
+                <a @onclick="logingOut" href="javascript:void(0)" >Logout</a>
+        </div>
+
+        <article class="content px-0">
+            <OnError />
+            <ProcessingModal />
+            <Detalles/>
+            
+
+            @Body
+        </article>
+    </main>
+</div>
+
+<div id="blazor-error-ui" data-nosnippet>
+    An unhandled error has occurred.
+    <a href="." class="reload">Reload</a>
+    <span class="dismiss">🗙</span>
+</div>
+</CascadingAuthenticationState>
+@code{
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            await DataService.ReloadAllAsync();
+            StateHasChanged();
+        }
+
+    }
+    private async void logingOut()
+    {
+        await DataService.LogOut();
+    }
+}
+
+

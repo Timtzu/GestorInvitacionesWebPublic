@@ -1,0 +1,53 @@
+﻿@page "/empleados"
+@using System.Text.Json
+@inject DataService DataService
+@attribute [StreamRendering]
+@attribute [Authorize]
+
+
+ <Addbtn Form="empleadoForm" />
+
+
+<Searchbtn OnSearch="Searching" OnClose="OnClose" />
+
+
+@if (!string.IsNullOrEmpty(errorMessage))
+{
+    <div class="alert alert-danger">@errorMessage</div>
+}
+
+@if (DataService.Empleados.Count == 0)
+{
+    <p>No hay empleados registrados</p>
+}
+else
+{
+    <EntityListPage T="Empleado" Entities="@listaEmpleados" CardComponentType="typeof(EmpleadoCard)" />
+}
+
+@code {
+    
+    private string? errorMessage;
+    private RenderFragment empleadoForm => @<EmpleadoForm />;
+    private List<Empleado> listaEmpleados = new List<Empleado>();
+    protected override async Task OnInitializedAsync()
+    {
+        listaEmpleados = DataService.Empleados;
+    }
+
+
+    public void Searching(string input)
+    {
+        listaEmpleados = DataService.Empleados
+           .Where( e => Utils.RemoveDiacritics(e.Nombre).Contains(input, StringComparison.OrdinalIgnoreCase) /*||
+                        c.NumeroTelefono.Contains(input, StringComparison.OrdinalIgnoreCase) ||
+                        c.Correo.Contains(input, StringComparison.OrdinalIgnoreCase)*/)
+           .ToList();
+        StateHasChanged();
+    }
+    public void OnClose()
+    {
+        listaEmpleados = DataService.Empleados;
+        StateHasChanged();
+    }
+}

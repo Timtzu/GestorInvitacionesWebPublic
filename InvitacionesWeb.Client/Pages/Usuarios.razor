@@ -1,0 +1,64 @@
+﻿@page "/usuarios"
+@attribute [Authorize(Policy = "AdminOnly")]
+@using System.Text.Json
+@inject DataService DataService
+@attribute [Authorize]
+@attribute [StreamRendering]
+
+<div>
+    <Addbtn Form="@UsuarioForm" />
+    <Searchbtn OnSearch="Searching" OnClose="OnClose" />
+</div>
+
+
+@if (!string.IsNullOrEmpty(errorMessage))
+{
+    <div class="alert alert-danger">@errorMessage</div>
+}
+
+@if (DataService.Usuarios.Count == 0)
+{
+    <p>No invitations found.</p>
+}
+
+else
+{
+
+    <EntityListPage T="Usuario" Entities="@listaUsuarios" CardComponentType="typeof(UsuarioCard)" />
+}
+
+@code {
+    private string? errorMessage;
+    private RenderFragment UsuarioForm => @<UsuarioForm />;
+
+    private List<Usuario> listaUsuarios = new List<Usuario>();
+
+    protected override async Task OnInitializedAsync()
+    {
+        await DataService.LoadUsuariosAsync();  // Await the asynchronous method naturally
+        listaUsuarios = DataService.Usuarios;
+    }
+   
+    protected void Dispose()
+    {
+        listaUsuarios.Clear();
+        DataService.Usuarios.Clear(); // Clear the list to free up memory   
+    }
+
+
+    public void Searching(string input)
+    {
+        listaUsuarios = DataService.Usuarios
+           .Where(u => Utils.RemoveDiacritics(u.NombreUsuario).Contains(input, StringComparison.OrdinalIgnoreCase) /*||
+                        c.NumeroTelefono.Contains(input, StringComparison.OrdinalIgnoreCase) ||
+                        c.Correo.Contains(input, StringComparison.OrdinalIgnoreCase)*/)
+           .ToList();
+        StateHasChanged();
+    }
+    public void OnClose()
+    {
+        listaUsuarios = DataService.Usuarios;
+        StateHasChanged();
+    }
+
+}

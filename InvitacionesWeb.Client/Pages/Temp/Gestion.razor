@@ -1,0 +1,31 @@
+﻿@using Microsoft.AspNetCore.Components.Authorization
+@attribute [Authorize]
+@inject AuthenticationStateProvider AuthenticationStateProvider
+
+<h3>Welcome to the Home Page</h3>
+
+@if (isAuthenticated)
+{
+    <p>You are successfully authenticated as @userName.</p>
+}
+else
+{
+    <p>Authentication state could not be verified.</p>
+}
+
+@code {
+    private bool isAuthenticated;
+    private string userName = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var authState = await AuthenticationStateProvider.GetAuthenticationStateAsync();
+        var user = authState.User;
+
+        isAuthenticated = user.Identity?.IsAuthenticated ?? false;
+        if (isAuthenticated)
+        {
+            userName = user.Identity.Name ?? "Unknown User";
+        }
+    }
+}

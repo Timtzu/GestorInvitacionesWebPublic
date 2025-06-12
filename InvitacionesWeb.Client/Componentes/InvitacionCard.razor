@@ -1,0 +1,60 @@
+﻿@inject DetallesService detallesService
+@inject DataService dataService
+@inject ErrorService errorService
+@inject ProcesamientoService PS
+@inject FormService FormService
+
+@inject IJSRuntime JS
+
+<EntityCard T="InvitacionWeb"
+            Entity="@Entity"
+            GetImageID="@(inv => inv.IdImage)"
+            IsOnline="@(inv => inv.Online)"
+            OnButtonClick="irAInvitacion">
+    <DataSection Context="inv">
+        <div>
+            <h4>@inv.Nombre</h4>
+            <p><strong>Tipo de Evento:</strong> @inv.TipoEvento</p>
+            @if (inv.FechaHosteo != DateTime.MinValue)
+            {
+                <p><strong>Fecha de Hosteo:</strong> @inv.FechaHosteo.ToString("d")</p>
+            }
+            @if (inv.FechaTermino != DateTime.MinValue)
+            {
+                <p><strong>Fecha de Termino:</strong> @inv.FechaTermino.ToString("d")</p>
+            }
+            <p><strong>Online:</strong> @(inv.Online ? "Si" : "No")</p>
+        </div>
+    </DataSection>
+</EntityCard>
+
+@code {
+    [Parameter] public InvitacionWeb? Entity { get; set; }
+    private RenderFragment invitacionForm => @<InvitacionForm invitacion=Entity updateContition=true />;
+    private void irAInvitacion()
+    {
+        detallesService.Show(Entity!.ToString(), "InvitacionWeb", EventCallback.Factory.Create(this, eliminarInvitacion), EventCallback.Factory.Create(this, actualizarInvitacion));
+        //await JS.InvokeVoidAsync("openInNewTab", invitacionWeb.Url);
+    }
+    private async Task eliminarInvitacion()
+    {
+        detallesService.Hide();
+        PS.Show("Eliminando Invitacion");
+        var (succes, mensaje) = await dataService.EliminarInvitacion(Entity!);
+        if (!succes)
+        {
+            PS.Hide();
+            errorService.Show(mensaje!);
+
+        }
+
+        PS.Hide();    
+        await Task.CompletedTask; // EventCallback requires async
+    }
+    private async Task actualizarInvitacion()
+    {
+        detallesService.Hide();
+        FormService.ShowModal(invitacionForm);
+        await Task.CompletedTask;
+    }
+}

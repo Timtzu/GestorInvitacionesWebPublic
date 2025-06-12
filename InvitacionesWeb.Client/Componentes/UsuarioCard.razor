@@ -1,0 +1,54 @@
+﻿@inject DetallesService detallesService
+@inject DataService dataService
+@inject ErrorService errorService
+@inject ProcesamientoService PS
+@inject FormService FormService
+
+<EntityCard T="Usuario"
+            Entity="@Entity"
+            GetImageID="@(user => null)"
+            IsOnline="@(user => true)"
+            OnButtonClick="verDetallesUsuario"
+            noImage=true>
+    <DataSection Context="user">
+        <div>
+            <h4>@user.NombreUsuario</h4>
+            <p><strong>No. Telefono:</strong> @user.Telefono</p>
+            <p><strong>Correo: </strong> @user.CorreoElectronico</p>
+            <p><strong>Rol: </strong> @user.Rol</p>
+        </div>
+    </DataSection>
+</EntityCard>
+
+@code {
+    [Parameter] public Usuario Entity { get; set; }
+    private RenderFragment UsuarioForm => @<UsuarioForm Usuario="@Entity" updateContition=true />;
+
+    private void verDetallesUsuario()
+    {
+        detallesService.Show(Entity!.ToString(), "Usuario",
+            EventCallback.Factory.Create(this, eliminarUsuario),
+            EventCallback.Factory.Create(this, actualizarUsuario));
+    }
+
+    private async Task eliminarUsuario()
+    {
+        detallesService.Hide();
+        PS.Show("Eliminado Usuario");
+        var (success, mensaje) = await dataService.EliminarUsuario(Entity!);
+        if (!success)
+        {
+            PS.Hide();
+            errorService.Show(mensaje!);
+        }
+        PS.Hide();
+        await Task.CompletedTask; // EventCallback requires async
+    }
+
+    private Task actualizarUsuario()
+    {
+        detallesService.Hide();
+        FormService.ShowModal(UsuarioForm);
+        return Task.CompletedTask;
+    }
+}

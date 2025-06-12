@@ -1,0 +1,130 @@
+﻿@using System.ComponentModel.DataAnnotations
+@inject FormService FormService
+@inject DataService DataService
+@inject ProcesamientoService PS
+@inject ErrorService ES
+
+<EditForm Model="@cliente" OnValidSubmit="HandleValidSubmit">
+    <DataAnnotationsValidator />
+
+    <div class="form-group">
+        <label for="nombre">Nombre</label>
+        <InputText id="nombre" class="form-control" @bind-Value="cliente.Nombre" />
+        <ValidationMessage For="@(() => cliente.Nombre)" />
+    </div>
+
+    <div class="form-group">
+        <label for="numeroTelefono">Número de Teléfono</label>
+        <InputText id="numeroTelefono" class="form-control" @bind-Value="cliente.NumeroTelefono" />
+        <ValidationMessage For="@(() => cliente.NumeroTelefono)" />
+    </div>
+
+    <div class="form-group">
+        <label for="correo">Correo Electrónico</label>
+        <InputText id="correo" type="email" class="form-control" @bind-Value="cliente.Correo" />
+        <ValidationMessage For="@(() => cliente.Correo)" />
+    </div>
+
+    <div class="form-group">
+        <label for="genero">Género</label>
+        <InputSelect id="genero" class="form-control" @bind-Value="cliente.Genero">
+            <option value="">Seleccione un género</option>
+            @foreach (var genero in generos)
+            {
+                <option value="@genero">@genero</option>
+            }
+        </InputSelect>
+    </div>
+
+    <div class="form-group">
+        <label for="comentarios">Comentarios</label>
+        <InputTextArea id="comentarios" class="form-control" @bind-Value="cliente.Comentarios" />
+    </div>
+
+    <div class="modal-actions">
+        <button type="submit" class="btn btn-primary">Guardar</button>
+        <button type="button" class="btn btn-secondary" @onclick="() => FormService.HideModal()">Cancelar</button>
+    </div>
+</EditForm>
+
+@code {
+    [Parameter]
+    public Cliente? cliente { get; set; } = new Cliente();
+
+    [Parameter]
+    public bool updateContition { get; set; } = false;
+
+    private List<string> generos = new() { "Masculino", "Femenino", "Otro" };
+
+    private async Task HandleValidSubmit()
+    {
+        PS.Show("Guardando cliente...");
+        if (!updateContition)
+        {
+            var (success, error) = await DataService.SaveClienteAsync(cliente);
+            if (success)
+            {
+                FormService.HideModal();
+                PS.Hide();
+            }
+            else
+            {
+                PS.Hide();
+                ES.Show($"Error al guardar Cliente {error}");
+            }
+        }
+        else
+        {
+            var (success, error) = await DataService.UpdateClientAsync(cliente);
+            
+            if (success)
+            {
+                FormService.HideModal();
+                PS.Hide();
+            }
+            else
+            {
+                PS.Hide();
+                ES.Show($"Error al actualizar Cliente {error}");
+            }
+        }
+
+    }
+}
+
+<style>
+    .form-group {
+        margin-bottom: 15px;
+    }
+
+    .form-control {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+    .modal-actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .btn {
+        padding: 8px 16px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    .btn-primary {
+        background-color: #007bff;
+        color: white;
+    }
+
+    .btn-secondary {
+        background-color: #6c757d;
+        color: white;
+    }
+</style>

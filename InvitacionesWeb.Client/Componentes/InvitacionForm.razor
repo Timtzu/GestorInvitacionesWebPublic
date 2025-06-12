@@ -1,0 +1,167 @@
+﻿@using System.ComponentModel.DataAnnotations
+@inject DataService DataService
+@inject ProcesamientoService PS
+@inject ErrorService ES
+@inject FormService FormService
+
+<EditForm Model="@invitacion" OnValidSubmit="HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <div class="form-group">
+        <label for="evento">Evento</label>
+        <InputText id="evento" class="form-control" @bind-Value="invitacion.Nombre" />
+        <ValidationMessage For="@(() => invitacion.Nombre)" />
+    </div>
+    <div class="form-group">
+        <label for="url">URL</label>
+        <InputTextArea id="url" class="form-control" @bind-Value="invitacion.Url" />
+        <ValidationMessage For="@(() => invitacion.Url)" />
+    </div>
+    <div class="form-group">
+        <label for="tipo">Tipos de Evento</label>
+        <InputSelect id="tipo" class="form-control" @bind-Value="invitacion.TipoEvento">
+            <option value="">Seleccione un tipo</option>
+            @foreach (var tipo in eventTypes)
+            {
+                <option value="@tipo">@tipo</option>
+            }
+        </InputSelect>
+    </div>
+    <div class="form-group">
+        <label for="online">Online</label>
+        <InputRadioGroup @bind-Value="invitacion.Online">
+            <InputRadio Value="true" /> si
+            <InputRadio Value="false" /> no
+        </InputRadioGroup>
+
+    </div>
+
+    <div class="form-group">
+        <label for="fechaHosteo">Fecha de Hosteo</label>
+        <InputDate id="fechaHosteo" class="form-control" @bind-Value="invitacion.FechaHosteo" />
+        <ValidationMessage For="@(() => invitacion.FechaHosteo)" />
+    </div>
+    <div class="form-group">
+        <label for="fechaTermino">Fecha de Termino</label>
+        <InputDate id="fechaTermino" class="form-control" @bind-Value="invitacion.FechaTermino" />
+        <ValidationMessage For="@(() => invitacion.FechaTermino)" />
+    </div>
+    <div class="form-group">
+        <label for="empleado">Empleado</label>
+        <InputSelect id="empleado" class="form-control"
+                     @bind-Value="empleadoId">
+            <option value="">Seleccione un empleado</option>
+            @foreach (Empleado empleado in DataService.Empleados)
+            {
+                <option value="@empleado.Id">@empleado.Nombre @empleado.NoEmpleado</option>
+            }
+        </InputSelect>
+        <ValidationMessage For="@(() => invitacion.Empleado)" />
+    </div>
+    <div class="form-group">
+        <label for="cliente">Cliente</label>
+        <InputSelect id="cliente" class="form-control"
+                     @bind-Value="clienteId">
+            <option value="">Seleccione un Cliente</option>
+            @foreach (Cliente cliente in DataService.Clientes)
+            {
+                <option value="@cliente.Id">@cliente.Nombre @cliente.NumeroTelefono</option>
+            }
+        </InputSelect>
+        <ValidationMessage For="@(() => invitacion.Cliente)" />
+    </div>
+    <div class="form-group">
+        <label for="imagen">Imagen</label>
+        <InputFile id="imagen" OnChange="HandleFileSelected" />
+    </div>
+    
+    <div class="modal-actions">
+        <button type="submit" class="btn btn-primary">Guardar</button>
+        <button type="button" class="btn btn-secondary" @onclick="() => FormService.HideModal()">Cancel</button>
+    </div>
+</EditForm>
+
+@code {
+    [Parameter]
+    public InvitacionWeb invitacion { get; set; } = new InvitacionWeb();
+    [Parameter]
+    public bool updateContition { get; set; } = false;
+    private List<string> eventTypes = new() { "boda", "cumpleaños", "reunion", "taller" };
+    private string _empleadoId = "";
+    private string _clienteId = "";
+    private IBrowserFile? selectedFile;
+
+
+    private string empleadoId
+    {
+        get => _empleadoId;
+        set
+        {
+            _empleadoId = value;
+            invitacion.Empleado = DataService.Empleados.FirstOrDefault(e => e.Id == value);
+        }
+    }
+
+    private string clienteId
+    {
+        get => _clienteId;
+        set
+        {
+            _clienteId = value;
+            invitacion.Cliente = DataService.Clientes.FirstOrDefault(c => c.Id == value);
+        }
+    }
+
+    protected override void OnInitialized()
+    {
+        // Initialize the intermediate properties if editing an existing InvitacionWeb
+        if (invitacion.Empleado != null)
+        {
+            _empleadoId = invitacion.Empleado.Id;
+        }
+        if (invitacion.Cliente != null)
+        {
+            _clienteId = invitacion.Cliente.Id;
+        }
+    }
+    private void HandleFileSelected(InputFileChangeEventArgs e)
+    {
+        selectedFile = e.File;
+    }
+    private async void HandleValidSubmit()
+    {
+        PS.Show("Guardando Invitacion...");
+        if (!updateContition)
+        {
+            var (success, error) = await DataService.SaveInvitacionAsync(invitacion, selectedFile);
+            if (success)
+            {
+                FormService.HideModal();
+                PS.Hide();
+            }
+            else
+            {
+                PS.Hide();
+                ES.Show($"Error al guardar Inivtacion: {error}");
+
+            }
+
+        }
+        else
+        {
+            var (successData, successImage, error) = await DataService.UpdateInvitacionAsync(invitacion, selectedFile);
+
+            if (successData && successImage)
+            {
+                FormService.HideModal();
+                PS.Hide();
+            }
+            else
+            {
+                PS.Hide();
+                ES.Show($"Error al actualizar la inforamacion o imagen: {error}");
+            }
+
+        }
+       
+    }
+}

@@ -1,0 +1,90 @@
+﻿
+@rendermode @(new InteractiveWebAssemblyRenderMode(prerender: true))
+@using Microsoft.AspNetCore.Components.Web
+@using Microsoft.AspNetCore.Http
+@inject NavigationManager Navigation
+@inject HttpClient Http
+@inject IHttpContextAccessor HttpContextAccessor
+
+
+<div class="container">
+    <form @onsubmit="HandleLogin">
+        <div class="form-group">
+            <label for="username">Username or Email</label>
+            <input type="text" id="username" class="form-control" @bind="loginModel.Username" autocomplete="username" required />
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <div class="password-wrapper">
+                <input type="@(showPassword ? "text" : "password")" id="password" class="form-control" @bind="loginModel.Password" autocomplete="current-password" spellcheck="false" required />
+                <button type="button" class="btn btn-secondary toggle-password" @onclick="TogglePasswordVisibility">
+                    <span class="icon @(showPassword ? "dashicons-hidden" : "dashicons-visibility")" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="form-check">
+            <input type="checkbox" id="rememberMe" class="form-check-input" @bind="loginModel.RememberMe" />
+            <label for="rememberMe" class="form-check-label">Remember Me</label>
+        </div>
+
+        <div class="form-group">
+            <button type="submit" class="btn btn-primary btn-large">Login</button>
+        </div>
+    </form>
+</div>
+
+@code {
+    private LoginModelForm loginModel = new();
+    private bool showPassword = false;
+    private string? errorMessage;
+
+
+
+    private void TogglePasswordVisibility()
+    {
+        showPassword = !showPassword;
+    }
+
+    private async Task HandleLogin()
+    {
+        try
+        {
+            var loginData = new
+            {
+                Username = loginModel.Username,
+                Password = loginModel.Password
+            };
+            Console.WriteLine(loginData.ToString());
+            var response = await Http.PostAsJsonAsync($"{Navigation.BaseUri}api/Auth/login", loginData);
+
+            response.EnsureSuccessStatusCode();
+
+            var result = await response.Content.ReadFromJsonAsync<dynamic>();
+            var token = result?.token?.ToString();
+
+            if (string.IsNullOrEmpty(token))
+            {
+                errorMessage = "No token received from the API";
+                return;
+            }
+
+            // Store the token in a cookie
+            HttpContextAccessor.HttpContext?.Response.Cookies.Append("auth_token", token, new CookieOptions
+            {
+                HttpOnly = true,
+                Secure = true,
+                SameSite = SameSiteMode.Strict,
+                Expires = DateTimeOffset.UtcNow.AddDays(7)
+            });
+
+            // Redirect to /Home
+            Navigation.NavigateTo("/Home");
+        }
+        catch (Exception ex)
+        {
+            errorMessage = $"An error occurred: {ex.Message}";
+        }
+    }
+}

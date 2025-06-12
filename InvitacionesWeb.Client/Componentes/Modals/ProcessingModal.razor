@@ -1,0 +1,29 @@
+﻿
+@inject ProcesamientoService ModalService
+@implements IDisposable
+
+<div class="modal @(ModalService.IsVisible ? "show" : "")" tabindex="-1" style="display: @(ModalService.IsVisible ? "block" : "none")">
+    <div class="modal-dialog modal-dialog-centered modal-responsive">
+        <div class="modal-content">
+            <div class="modal-body text-center">
+                <div class="spinner-border text-primary" role="status">
+                    <span class="visually-hidden">Processing...</span>
+                </div>
+                <p class="mt-3">@ModalService.Message</p>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal-backdrop @(ModalService.IsVisible ? "show" : "")" style="display: @(ModalService.IsVisible ? "block" : "none")"></div>
+
+@code {
+    protected override void OnInitialized()
+    {
+        ModalService.OnChange += StateHasChanged;
+    }
+
+    public void Dispose()
+    {
+        ModalService.OnChange -= StateHasChanged;
+    }
+}

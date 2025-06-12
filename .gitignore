@@ -1,0 +1,27 @@
+# Visual Studio / .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.csproj.user
+.vs/
+packages/
+*.nupkg
+
+# Blazor-specific
+wwwroot/**/*.js.map
+wwwroot/**/*.css.map
+
+# Node.js (if using npm for client-side)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment files
+.env
+*.env.*
+
+# Other
+*.bak
+*.log

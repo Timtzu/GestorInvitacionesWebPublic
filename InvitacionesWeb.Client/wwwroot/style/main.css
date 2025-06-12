@@ -1,0 +1,7 @@
+﻿.div-container {
+    width: 80%;
+    padding: 20px;
+    box-sizing: border-box; /* Ensures padding doesn’t affect total width */
+    background-color: #f0f0f0; /* Optional: light background for visibility */
+    border: 1px solid #ccc; /* Optional: border for structure */
+}

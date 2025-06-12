@@ -1,0 +1,62 @@
+﻿
+@inject DetallesService DetallesService
+@implements IDisposable
+
+
+
+<div class="modal @(DetallesService.IsVisible ? "show" : "")" tabindex="-1" style="display: @(DetallesService.IsVisible ? "block" : "none")">
+    <div class="modal-dialog modal-dialog-centered modal-responsive">
+        <div class="modal-content">
+            <div class="modal-header bg-info text-white">
+                <h5 class="modal-title">Detalles de @DetallesService.EntityName</h5>
+                <button type="button" class="btn-close btn-close-white" aria-label="Close" @onclick="DetallesService.Hide"></button>
+            </div>
+            <div class="modal-body">
+                <pre class="entity-details">@DetallesService.toString</pre>
+            </div>
+            <div class="modal-footer">
+                
+                <AuthorizeView Policy="AdminOnly">
+                    @if (DetallesService.OnDelete.HasDelegate)
+                    {
+                        <button type="button" class="btn btn-danger btn-sm" @onclick="HandleDelete">Eliminar</button>
+                    }
+                    @if (DetallesService.OnUpdate.HasDelegate)
+                    {
+                        <button type="button" class="btn btn-primary btn-sm" @onclick="HandleUpdate">Actualizar</button>
+                    }
+                </AuthorizeView>
+                
+                <button type="button" class="btn btn-secondary btn-sm" @onclick="DetallesService.Hide">Cancelar</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal-backdrop @(DetallesService.IsVisible ? "show" : "")" style="display: @(DetallesService.IsVisible ? "block" : "none")"></div>
+
+@code {
+    protected override void OnInitialized()
+    {
+        DetallesService.OnChange += StateHasChanged;
+    }
+
+    private async Task HandleDelete()
+    {
+        await DetallesService.OnDelete.InvokeAsync();
+    }
+    private async Task HandleUpdate()
+    {
+        await DetallesService.OnUpdate.InvokeAsync();
+    }
+
+    public void Dispose()
+    {
+        DetallesService.OnChange -= StateHasChanged;
+       
+    }
+
+
+
+
+   
+}

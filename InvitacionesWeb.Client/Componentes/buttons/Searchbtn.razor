@@ -1,0 +1,142 @@
+﻿@using Microsoft.AspNetCore.Components.Web
+
+<div class="search-button" @onclick="ToggleSearchBar">
+    @if (isSearchBarVisible)
+    {
+        <div class="search-bar-container" @onclick:stopPropagation>
+            <input type="text" class="search-input" placeholder="Search..." @oninput="OnSearchInput" />
+            <button class="close-button" @onclick="ToggleSearchBar">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+    }
+    else
+    {
+        <i class="bi bi-search search-icon"></i>
+    }
+</div>
+
+@code {
+
+    [Parameter] public EventCallback<string> OnSearch { get; set; }
+    [Parameter] public EventCallback OnClose { get; set; }
+    private bool isSearchBarVisible = false;
+    private async Task ToggleSearchBar()
+    {
+        isSearchBarVisible = !isSearchBarVisible;
+        await OnClose.InvokeAsync();
+    }
+
+    private async Task OnSearchInput(ChangeEventArgs e)
+    {
+        await OnSearch.InvokeAsync(e.Value?.ToString() ?? string.Empty);
+    }
+}
+
+<style>
+    .search-button {
+        position: fixed;
+        bottom: 20px;
+        right: 100px;
+        width: 70px;
+        height: 70px;
+        background-color: #007bff;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        margin: 10px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        z-index: 1000;
+    }
+
+    .search-icon {
+        font-size: 30px;
+        color: white;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    }
+
+    .search-bar-container {
+        position: absolute;
+        bottom: 80px;
+        right: 0;
+        display: flex;
+        align-items: center;
+        background-color: white;
+        border-radius: 25px;
+        padding: 5px 10px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    .search-input {
+        border: none;
+        outline: none;
+        padding: 8px;
+        font-size: 16px;
+        width: 200px;
+        border-radius: 20px;
+    }
+
+    .close-button {
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 5px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+        .close-button i {
+            font-size: 20px;
+            color: #333;
+        }
+
+    @@media (max-width: 768px) {
+        .search-button
+
+    {
+        width: 70px;
+        height: 70px;
+        right: 105px;
+    }
+
+    .search-icon {
+        font-size: 45px;
+    }
+
+    .search-bar-container {
+        width: 180px;
+    }
+
+    .search-input {
+        width: 140px;
+    }
+
+    }
+
+    @@media (max-width: 480px) {
+        .search-button
+
+    {
+        width: 50px;
+        height: 50px;
+        bottom: 10px;
+        right: 10px;
+    }
+
+    .search-icon {
+        font-size: 30px;
+    }
+
+    .search-bar-container {
+        width: 160px;
+    }
+
+    .search-input {
+        width: 120px;
+    }
+
+    }
+</style>
