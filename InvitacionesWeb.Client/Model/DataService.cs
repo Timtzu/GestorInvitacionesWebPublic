@@ -26,6 +26,7 @@ namespace InvitacionesWeb.Client.Model
         public List<InvitacionWeb> Invitaciones { get; private set; } = new List<InvitacionWeb>();
         public List<Usuario> Usuarios { get; private set; } = new List<Usuario>();
 
+        private string _noIdImage = "1guHGFC3UUKJ2aR3RpchIniuV0xaGJTsF";
         public DataService(HttpClient httpClient, NavigationManager navigationManager)
         {
             _httpClient = httpClient;
@@ -148,7 +149,7 @@ namespace InvitacionesWeb.Client.Model
         // CRUD for Empleado
         public async Task<(bool Success, string? ErrorMessage)> SaveEmpleadoAsync(Empleado empleado, IBrowserFile? selectedFile = null)
         {
-            string? imageId = "1__walE5_e9xh9VfcvA-BXkvcHBLaK2Ei"; // Default image ID
+            string? imageId = _noIdImage; // Default image ID
             if (selectedFile != null)
             {
                 var (success, uploadedImageId, errorMessage) = await UploadImageAsync(selectedFile, "api/imageupload/empleado");
@@ -171,7 +172,7 @@ namespace InvitacionesWeb.Client.Model
                     successImage = false;
                     errorMessage = uploadError;
                 }
-                else if (!string.IsNullOrEmpty(empleado.ImagenId))
+                else if (!string.IsNullOrEmpty(empleado.ImagenId) && (!empleado.ImagenId.Equals(_noIdImage)))
                 {
                     var deleteResponse = await _httpClient.DeleteAsync($"{_baseUrl}api/imageupload/eliminarArchivo/{empleado.ImagenId}");
                     if (!deleteResponse.IsSuccessStatusCode)
@@ -192,7 +193,7 @@ namespace InvitacionesWeb.Client.Model
 
         public async Task<(bool Success, string? ErrorMessage)> EliminarEmpleado(Empleado empleado)
         {
-            if (!string.IsNullOrEmpty(empleado.ImagenId))
+            if (!string.IsNullOrEmpty(empleado.ImagenId) && (!empleado.ImagenId.Equals(_noIdImage)))
             {
                 var deleteImageResponse = await _httpClient.DeleteAsync($"{_baseUrl}api/imageupload/eliminarArchivo/{empleado.ImagenId}");
                 if (!deleteImageResponse.IsSuccessStatusCode)
@@ -344,7 +345,7 @@ namespace InvitacionesWeb.Client.Model
         public void ReloadPage(string page)
         {
             string navgacion = "clientes";
-            if (page.Equals("clientes"))
+            if (page.Equals(navgacion))
             {
                 navgacion = "empleados";
             }

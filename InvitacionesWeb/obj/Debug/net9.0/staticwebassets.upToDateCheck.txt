@@ -45,6 +45,7 @@ wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
 wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
 wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
 wwwroot\modals.css
+wwwroot\invitacionesWebIcon.png
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map

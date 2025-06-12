@@ -37,7 +37,6 @@ namespace InvitacionesWeb.Client.Controller
                 var response = await _httpClient.GetAsync($"{baseUrl}api/auth/user-claims");
                 if (response.IsSuccessStatusCode)
                 {
-                    Console.WriteLine("SIS SE PUDO");
                     var claims = await response.Content.ReadFromJsonAsync<List<ClaimDto>>();
                     var identity = new ClaimsIdentity(
                         claims?.Select(c => new Claim(c.Type, c.Value)),

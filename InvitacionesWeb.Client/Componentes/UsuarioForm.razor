@@ -38,7 +38,7 @@
     
     <div class="form-group">
         <label for="password">Contraseña</label>
-        <InputText id="password" type="password" class="form-control" @bind-Value="usuario.hashedString" />
+        <InputText id="password" type="password" class="form-control" @bind-Value="PasswordInput " />
     </div>
 
     <div class="modal-actions">
@@ -55,6 +55,12 @@
     public bool updateContition { get; set; } = false;
 
     private List<string> roles = new() { "admin", "regular" };
+
+    private string PasswordInput
+    {
+        get => updateContition ? string.Empty : usuario.hashedString;
+        set => usuario.hashedString = value;
+    }
 
     private async Task HandleValidSubmit()
     {

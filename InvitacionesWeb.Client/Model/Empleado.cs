@@ -55,16 +55,16 @@ public class Empleado
         public override string ToString()
         {
             StringBuilder sb = new StringBuilder();
-            sb.AppendLine($"  ID: {(Id ?? "N/A")}");
-            sb.AppendLine($"  Nombre: {(Nombre ?? "N/A")}");
-            sb.AppendLine($"  No. Empleado: {NoEmpleado}");
-            sb.AppendLine($"  Puesto: {(Puesto ?? "N/A")}");
-            sb.AppendLine($"  Area: {(Area ?? "N/A")}");
-            sb.AppendLine($"  Activo: {Activo}");
-            sb.AppendLine($"  Fecha de Ingreso: {(FechaIngreso == DateTime.MinValue ? "N/A" : FechaIngreso.ToString("yyyy-MM-dd"))}");
-            sb.AppendLine($"  Fecha de Egreso: {(FechaEgreso == DateTime.MinValue ? "N/A" : FechaEgreso.ToString("yyyy-MM-dd"))}");
-            sb.AppendLine($"  Contacto: {(Contacto ?? "N/A")}");
-            sb.AppendLine($"  Comentarios: {(Comentarios ?? "N/A")}");
+            sb.AppendLine($"ID: {(Id ?? "N/A")}");
+            sb.AppendLine($"Nombre: {(Nombre ?? "N/A")}");
+            sb.AppendLine($"No. Empleado: {NoEmpleado}");
+            sb.AppendLine($"Puesto: {(Puesto ?? "N/A")}");
+            sb.AppendLine($"Area: {(Area ?? "N/A")}");
+            sb.AppendLine($"Activo: {Activo}");
+            sb.AppendLine($"Fecha de Ingreso: {(FechaIngreso == DateTime.MinValue ? "N/A" : FechaIngreso.ToString("yyyy-MM-dd"))}");
+            sb.AppendLine($"Fecha de Egreso: {(FechaEgreso == DateTime.MinValue ? "N/A" : FechaEgreso.ToString("yyyy-MM-dd"))}");
+            sb.AppendLine($"Contacto: {(Contacto ?? "N/A")}");
+            sb.AppendLine($"Comentarios: {(Comentarios ?? "N/A")}");
             
       
             return sb.ToString();

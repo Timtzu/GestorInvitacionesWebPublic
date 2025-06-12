@@ -1,0 +1,14 @@
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\wwwroot\img\boda.jpg
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\wwwroot\img\bodaComentarios.jpg
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\wwwroot\img\bodaInv3.jpg
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\wwwroot\img\bodaInvi.jpg
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\wwwroot\img\bodaInvi2.jpg
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\wwwroot\img\cum.jpg
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\wwwroot\img\cum2.jpg
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\wwwroot\img\cum3.jpg
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\wwwroot\img\cum5.jpeg
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\wwwroot\img\cumpleanos.webp
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\wwwroot\img\data.jpg
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\wwwroot\img\meeting.jpg
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\wwwroot\img\reunion.jpg
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\wwwroot\img\wedding.jpg

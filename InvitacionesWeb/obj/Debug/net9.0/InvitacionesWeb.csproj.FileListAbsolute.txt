@@ -243,7 +243,6 @@ C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\com
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\compressed\vg83kojkei-63fj8s7r0e.gz
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\compressed\zbzmnp4cs8-0j3bgjxly4.gz
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\compressed\n78oyg0aii-dkllumn1mt.gz
-C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\compressed\mrwpo18d3q-92y2izn8lv.gz
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\compressed\6p9y3fzs0e-aaucv2b2l0.gz
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\staticwebassets.build.json
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\staticwebassets.build.json.cache
@@ -256,3 +255,4 @@ C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\ref
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\InvitacionesWeb.pdb
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\InvitacionesWeb.genruntimeconfig.cache
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\ref\InvitacionesWeb.dll
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\compressed\mrwpo18d3q-jalrn365h1.gz

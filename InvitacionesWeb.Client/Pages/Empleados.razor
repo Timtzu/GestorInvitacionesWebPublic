@@ -5,10 +5,8 @@
 @attribute [Authorize]
 
 
- <Addbtn Form="empleadoForm" />
-
-
 <Searchbtn OnSearch="Searching" OnClose="OnClose" />
+ <Addbtn Form="empleadoForm" />
 
 
 @if (!string.IsNullOrEmpty(errorMessage))
@@ -16,7 +14,7 @@
     <div class="alert alert-danger">@errorMessage</div>
 }
 
-@if (DataService.Empleados.Count == 0)
+@if (listaEmpleados.Count == 0)
 {
     <p>No hay empleados registrados</p>
 }

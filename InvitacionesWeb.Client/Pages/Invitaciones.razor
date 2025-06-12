@@ -6,10 +6,8 @@
 @inject DataService DataService;
 @attribute [Authorize]
 
-
-<Addbtn Form="invitacionForm"/>
 <Searchbtn OnSearch="Searching" OnClose="OnClose" />
-
+<Addbtn Form="invitacionForm" />
 
 @if (!string.IsNullOrEmpty(errorMessage))
 {

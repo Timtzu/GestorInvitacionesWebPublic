@@ -4,11 +4,9 @@
 @attribute [StreamRendering]
 @attribute [Authorize]
 
-<div>
-    <Addbtn Form="@clienteForm" />
-    <Searchbtn OnSearch="Searching" OnClose="OnClose" />
-</div>
 
+<Searchbtn OnSearch="Searching" OnClose="OnClose" />
+<Addbtn Form="@clienteForm" />
 
 @if (!string.IsNullOrEmpty(errorMessage))
 {

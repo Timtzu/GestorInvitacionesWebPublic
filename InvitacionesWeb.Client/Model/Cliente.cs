@@ -32,12 +32,12 @@ namespace InvitacionesWeb.Client.Model
         public override string ToString()
         {
             StringBuilder sb = new StringBuilder();
-            sb.AppendLine($"  ID: {(Id ?? "N/A")}");
-            sb.AppendLine($"  Nombre: {(Nombre ?? "N/A")}");
-            sb.AppendLine($"  Número de Teléfono: {(NumeroTelefono ?? "N/A")}");
-            sb.AppendLine($"  Correo: {(Correo ?? "N/A")}");
-            sb.AppendLine($"  Género: {(Genero ?? "N/A")}");
-            sb.AppendLine($"  Comentarios: {(Comentarios ?? "N/A")}");
+            sb.AppendLine($"ID: {(Id ?? "N/A")}");
+            sb.AppendLine($"Nombre: {(Nombre ?? "N/A")}");
+            sb.AppendLine($"Número de Teléfono: {(NumeroTelefono ?? "N/A")}");
+            sb.AppendLine($"Correo: {(Correo ?? "N/A")}");
+            sb.AppendLine($"Género: {(Genero ?? "N/A")}");
+            sb.AppendLine($"Comentarios: {(Comentarios ?? "N/A")}");
             return sb.ToString();
         }
     }

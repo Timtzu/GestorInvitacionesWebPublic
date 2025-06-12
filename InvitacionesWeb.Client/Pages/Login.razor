@@ -104,7 +104,6 @@
                 errorMessage = "No token received from the API. Check the API response structure.";
                 return;
             }
-            Console.WriteLine("AQUI APUNTO DE EJECUTAR XD");
             await AuthStateProvider.RefreshAuthenticationStateAsync();
             // Redirect to Home (cookie is set by the server-side API)
             Navigation.NavigateTo("/InvitacionesWeb");
