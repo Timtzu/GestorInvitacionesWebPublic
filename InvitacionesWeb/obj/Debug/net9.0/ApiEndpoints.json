@@ -1,5 +1,21 @@
 [
   {
+    "ContainingType": "InvitacionesWeb.Controller.AuditLogController",
+    "Method": "CreateAuditLog",
+    "RelativePath": "api/AuditLog",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "InvitacionesWeb.Client.Model.AuditLogRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "InvitacionesWeb.Controller.AuthController",
     "Method": "GetAll",
     "RelativePath": "api/Auth",

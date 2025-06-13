@@ -1,17 +1,11 @@
-﻿using InvitacionesWeb.Client.Pages;
+﻿using InvitacionesWeb.Client.Model;
 using Microsoft.AspNetCore.Components;
 using Microsoft.AspNetCore.Components.Forms;
-using MongoDB.Bson;
-using System;
-using System.Collections.Generic;
-using System.Net;
-using System.Net.Http;
-using System.Reflection.Metadata;
 using System.Text;
 using System.Text.Json;
-using System.Threading.Tasks;
+using InvitacionesWeb.Client.Controller;
 
-namespace InvitacionesWeb.Client.Model
+namespace InvitacionesWeb.Client.Controller
 {
     public class DataService
     {
@@ -19,21 +13,22 @@ namespace InvitacionesWeb.Client.Model
         private readonly NavigationManager _navigationManager;
         private readonly JsonSerializerOptions _options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
         public string? _baseUrl;
+        private readonly AuditLogClientService _audiLogService;
 
         // Shared data storage
-        public List<Cliente> Clientes { get;  private set; } = new List<Cliente>();
+        public List<Cliente> Clientes { get; private set; } = new List<Cliente>();
         public List<Empleado> Empleados { get; private set; } = new List<Empleado>();
         public List<InvitacionWeb> Invitaciones { get; private set; } = new List<InvitacionWeb>();
         public List<Usuario> Usuarios { get; private set; } = new List<Usuario>();
 
         private string _noIdImage = "1guHGFC3UUKJ2aR3RpchIniuV0xaGJTsF";
-        public DataService(HttpClient httpClient, NavigationManager navigationManager)
+
+        public DataService(HttpClient httpClient, NavigationManager navigationManager, AuditLogClientService auditLogService)
         {
             _httpClient = httpClient;
             _navigationManager = navigationManager;
             _baseUrl = _navigationManager.BaseUri;
-
-            // Note: Consider initializing data asynchronously outside the constructor
+            _audiLogService = auditLogService;
         }
 
         // Reload all data in parallel
@@ -55,6 +50,21 @@ namespace InvitacionesWeb.Client.Model
                 var newEntity = JsonSerializer.Deserialize<T>(responseJson, _options) ?? throw new InvalidOperationException("Deserialization returned null");
                 list.Add(newEntity);
                 ReloadPage(pageName);
+
+                // Log the create action
+                var id = newEntity.GetType().GetProperty("Id")?.GetValue(newEntity)?.ToString();
+                if (!string.IsNullOrEmpty(id))
+                {
+                    try
+                    {
+                        await _audiLogService.LogChangeAsync("Create", typeof(T).Name, newEntity);
+                    }
+                    catch (Exception ex)
+                    {
+                        Console.WriteLine($"Error logging create for {typeof(T).Name} with ID {id}: {ex.Message}");
+                    }
+                }
+
                 return (true, null);
             }
             else
@@ -83,9 +93,19 @@ namespace InvitacionesWeb.Client.Model
                 {
                     int index = list.IndexOf(oldEntity);
                     list[index] = entity;
-
                 }
                 ReloadPage(pageName);
+
+                // Log the update action
+                try
+                {
+                    await _audiLogService.LogChangeAsync("Update", typeof(T).Name, entity);
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error logging update for {typeof(T).Name} with ID {id}: {ex.Message}");
+                }
+
                 return (true, null);
             }
             else
@@ -109,6 +129,17 @@ namespace InvitacionesWeb.Client.Model
             {
                 list.Remove(entity);
                 ReloadPage(pageName);
+
+                // Log the delete action
+                try
+                {
+                    await _audiLogService.LogChangeAsync("Delete", typeof(T).Name, entity);
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error logging delete for {typeof(T).Name} with ID {id}: {ex.Message}");
+                }
+
                 return (true, "Se ha eliminado correctamente");
             }
             else
@@ -133,14 +164,17 @@ namespace InvitacionesWeb.Client.Model
         {
             return await DeleteEntityAsync(cliente, "api/Cliente", Clientes, "clientes");
         }
+
         public async Task<(bool Success, string? ErrorMessage)> EliminarUsuario(Usuario usuario)
         {
             return await DeleteEntityAsync(usuario, "api/Auth", Usuarios, "usuarios");
         }
+
         public async Task<(bool Success, string? ErrorMessage)> UpdateUsuarioAsync(Usuario usuario)
         {
             return await UpdateEntityAsync(usuario, "api/Auth", Usuarios, "usuarios");
         }
+
         public async Task<(bool Success, string? ErrorMessage)> SaveUsuarioAsync(Usuario usuario)
         {
             return await SaveEntityAsync(usuario, "api/Auth/register", Usuarios, "usuarios");
@@ -172,7 +206,7 @@ namespace InvitacionesWeb.Client.Model
                     successImage = false;
                     errorMessage = uploadError;
                 }
-                else if (!string.IsNullOrEmpty(empleado.ImagenId) && (!empleado.ImagenId.Equals(_noIdImage)))
+                else if (!string.IsNullOrEmpty(empleado.ImagenId) && !empleado.ImagenId.Equals(_noIdImage))
                 {
                     var deleteResponse = await _httpClient.DeleteAsync($"{_baseUrl}api/imageupload/eliminarArchivo/{empleado.ImagenId}");
                     if (!deleteResponse.IsSuccessStatusCode)
@@ -193,7 +227,7 @@ namespace InvitacionesWeb.Client.Model
 
         public async Task<(bool Success, string? ErrorMessage)> EliminarEmpleado(Empleado empleado)
         {
-            if (!string.IsNullOrEmpty(empleado.ImagenId) && (!empleado.ImagenId.Equals(_noIdImage)))
+            if (!string.IsNullOrEmpty(empleado.ImagenId) && !empleado.ImagenId.Equals(_noIdImage))
             {
                 var deleteImageResponse = await _httpClient.DeleteAsync($"{_baseUrl}api/imageupload/eliminarArchivo/{empleado.ImagenId}");
                 if (!deleteImageResponse.IsSuccessStatusCode)
@@ -277,7 +311,6 @@ namespace InvitacionesWeb.Client.Model
             return await DeleteEntityAsync(invitacion, "api/InvitacionWeb", Invitaciones, "invitacionesweb");
         }
 
-
         // Image upload helper
         public async Task<(bool Success, string? ImageId, string? ErrorMessage)> UploadImageAsync(IBrowserFile selectedFile, string partialUrl)
         {
@@ -309,17 +342,16 @@ namespace InvitacionesWeb.Client.Model
                 Clientes = JsonSerializer.Deserialize<List<Cliente>>(json, _options) ?? new List<Cliente>();
             }
         }
+
         public async Task LoadUsuariosAsync()
         {
             var response = await _httpClient.GetAsync($"{_baseUrl}api/Auth");
-
             if (response.IsSuccessStatusCode)
             {
                 var json = await response.Content.ReadAsStringAsync();
                 Usuarios = JsonSerializer.Deserialize<List<Usuario>>(json, _options) ?? new List<Usuario>();
             }
         }
-          
 
         public async Task LoadEmpleadosAsync()
         {
@@ -352,6 +384,7 @@ namespace InvitacionesWeb.Client.Model
             _navigationManager.NavigateTo(_baseUrl + navgacion);
             _navigationManager.NavigateTo($"{_baseUrl}{page}");
         }
+
         public void ClearCache()
         {
             Clientes.Clear();
@@ -359,6 +392,7 @@ namespace InvitacionesWeb.Client.Model
             Invitaciones.Clear();
             Usuarios.Clear();
         }
+
         public async Task LogOut()
         {
             try
@@ -376,6 +410,5 @@ namespace InvitacionesWeb.Client.Model
             }
             _navigationManager.NavigateTo(_baseUrl!, forceLoad: true);
         }
-       
     }
 }

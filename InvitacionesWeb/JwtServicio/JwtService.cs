@@ -20,13 +20,13 @@ namespace InvitacionesWeb.JwtServicio
         {
             var claims = new List<Claim>
         {
-            new Claim(ClaimTypes.Name, user.NombreUsuario),
+            new Claim(ClaimTypes.Name, user.NombreUsuario!),
             new Claim(JwtRegisteredClaimNames.Jti, Guid.NewGuid().ToString()),
-            new Claim(ClaimTypes.Role, user.Rol), // Add role as a claim
+            new Claim(ClaimTypes.Role, user.Rol !), // Add role as a claim
            
         };
 
-            var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(_config["Jwt:Key"]));
+            var key = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(_config["Jwt:Key"]!));
             var creds = new SigningCredentials(key, SecurityAlgorithms.HmacSha256);
             var token = new JwtSecurityToken(
                 issuer: _config["Jwt:Issuer"],
