@@ -1,11 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "V2+iLQJ6Igo=",
+  "dgSpecHash": "TaZrgCkE48o=",
   "success": true,
   "projectFilePath": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\InvitacionesWeb.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\erick\\.nuget\\packages\\aspnetcore.identity.mongodbcore\\6.0.0\\aspnetcore.identity.mongodbcore.6.0.0.nupkg.sha512",
     "C:\\Users\\erick\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
+    "C:\\Users\\erick\\.nuget\\packages\\blazored.toast\\4.2.1\\blazored.toast.4.2.1.nupkg.sha512",
     "C:\\Users\\erick\\.nuget\\packages\\dnsclient\\1.6.1\\dnsclient.1.6.1.nupkg.sha512",
     "C:\\Users\\erick\\.nuget\\packages\\google.apis\\1.69.0\\google.apis.1.69.0.nupkg.sha512",
     "C:\\Users\\erick\\.nuget\\packages\\google.apis.auth\\1.69.0\\google.apis.auth.1.69.0.nupkg.sha512",

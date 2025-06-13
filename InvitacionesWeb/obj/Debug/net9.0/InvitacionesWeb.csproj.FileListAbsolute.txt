@@ -255,4 +255,6 @@ C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\ref
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\InvitacionesWeb.pdb
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\InvitacionesWeb.genruntimeconfig.cache
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\ref\InvitacionesWeb.dll
-C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\compressed\mrwpo18d3q-jalrn365h1.gz
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\bin\Debug\net9.0\Blazored.Toast.dll
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\compressed\5pb5ikadpp-2eijknf10w.gz
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb\obj\Debug\net9.0\compressed\mrwpo18d3q-ksqshi1qzq.gz

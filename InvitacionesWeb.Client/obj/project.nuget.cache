@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "9DlbSMheIos=",
+  "dgSpecHash": "FvoQ9Jw6dW8=",
   "success": true,
   "projectFilePath": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\erick\\.nuget\\packages\\blazored.toast\\4.2.1\\blazored.toast.4.2.1.nupkg.sha512",
     "C:\\Users\\erick\\.nuget\\packages\\microsoft.aspnetcore.authorization\\9.0.5\\microsoft.aspnetcore.authorization.9.0.5.nupkg.sha512",
     "C:\\Users\\erick\\.nuget\\packages\\microsoft.aspnetcore.components\\9.0.5\\microsoft.aspnetcore.components.9.0.5.nupkg.sha512",
     "C:\\Users\\erick\\.nuget\\packages\\microsoft.aspnetcore.components.analyzers\\9.0.5\\microsoft.aspnetcore.components.analyzers.9.0.5.nupkg.sha512",

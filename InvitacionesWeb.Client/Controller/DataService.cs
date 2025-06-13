@@ -1,9 +1,11 @@
-﻿using InvitacionesWeb.Client.Model;
+﻿using Blazored.Toast.Services;
+using InvitacionesWeb.Client.Controller;
+using InvitacionesWeb.Client.Model;
 using Microsoft.AspNetCore.Components;
 using Microsoft.AspNetCore.Components.Forms;
 using System.Text;
 using System.Text.Json;
-using InvitacionesWeb.Client.Controller;
+
 
 namespace InvitacionesWeb.Client.Controller
 {
@@ -22,13 +24,15 @@ namespace InvitacionesWeb.Client.Controller
         public List<Usuario> Usuarios { get; private set; } = new List<Usuario>();
 
         private string _noIdImage = "1guHGFC3UUKJ2aR3RpchIniuV0xaGJTsF";
+        private IToastService _toastService { get; set; }
 
-        public DataService(HttpClient httpClient, NavigationManager navigationManager, AuditLogClientService auditLogService)
+        public DataService(HttpClient httpClient, NavigationManager navigationManager, AuditLogClientService auditLogService, IToastService toastService)
         {
             _httpClient = httpClient;
             _navigationManager = navigationManager;
             _baseUrl = _navigationManager.BaseUri;
             _audiLogService = auditLogService;
+            _toastService = toastService;
         }
 
         // Reload all data in parallel
@@ -64,7 +68,7 @@ namespace InvitacionesWeb.Client.Controller
                         Console.WriteLine($"Error logging create for {typeof(T).Name} with ID {id}: {ex.Message}");
                     }
                 }
-
+                _toastService.ShowSuccess("Se ha guardado el registro");
                 return (true, null);
             }
             else
@@ -105,7 +109,7 @@ namespace InvitacionesWeb.Client.Controller
                 {
                     Console.WriteLine($"Error logging update for {typeof(T).Name} with ID {id}: {ex.Message}");
                 }
-
+                _toastService.ShowSuccess("Se ha actualizado el registro");
                 return (true, null);
             }
             else
@@ -139,7 +143,7 @@ namespace InvitacionesWeb.Client.Controller
                 {
                     Console.WriteLine($"Error logging delete for {typeof(T).Name} with ID {id}: {ex.Message}");
                 }
-
+                _toastService.ShowInfo("Se ha eliminado el registro");
                 return (true, "Se ha eliminado correctamente");
             }
             else

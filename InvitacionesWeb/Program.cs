@@ -1,3 +1,4 @@
+using Blazored.Toast;
 using InvitacionesWeb.Client.Controller;
 using InvitacionesWeb.Client.Model;
 using InvitacionesWeb.Client.Model.Modal;
@@ -96,6 +97,7 @@ namespace InvitacionesWeb
             builder.Services.AddSingleton<DetallesService>();
             builder.Services.AddSingleton<FormService>();
             builder.Services.AddScoped<AuditLogClientService>();
+            builder.Services.AddBlazoredToast();
 
             builder.Services.AddControllers(options =>
             {

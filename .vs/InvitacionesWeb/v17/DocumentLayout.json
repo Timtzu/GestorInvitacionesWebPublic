@@ -3,24 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\pages\\usuarios.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\pages\\usuarios.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|solutionrelative:invitacionesweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\componentes\\invitacionform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\componentes\\invitacionform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb\\controller\\auditlogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|solutionrelative:invitacionesweb\\controller\\auditlogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\controller\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\controller\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\componentes\\clienteform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\componentes\\clienteform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|solutionrelative:invitacionesweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\controller\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\controller\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|solutionrelative:invitacionesweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb\\controller\\auditlogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|solutionrelative:invitacionesweb\\controller\\auditlogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\model\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -29,14 +49,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\model\\auditlogrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\model\\auditlogrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\controller\\auditlogclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\controller\\auditlogclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb\\controller\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|solutionrelative:invitacionesweb\\controller\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,24 +58,102 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataService.cs",
+              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Controller\\DataService.cs",
+              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Controller\\DataService.cs",
+              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Controller\\DataService.cs",
+              "RelativeToolTip": "InvitacionesWeb.Client\\Controller\\DataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T22:10:28.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "ClienteForm.razor",
+              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\ClienteForm.razor",
+              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Componentes\\ClienteForm.razor",
+              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\ClienteForm.razor",
+              "RelativeToolTip": "InvitacionesWeb.Client\\Componentes\\ClienteForm.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-13T22:09:04.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InvitacionForm.razor",
+              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\InvitacionForm.razor",
+              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Componentes\\InvitacionForm.razor",
+              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\InvitacionForm.razor",
+              "RelativeToolTip": "InvitacionesWeb.Client\\Componentes\\InvitacionForm.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-13T22:09:00.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\_Imports.razor",
+              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\_Imports.razor",
+              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\_Imports.razor",
+              "RelativeToolTip": "InvitacionesWeb.Client\\_Imports.razor",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-13T22:05:57.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Usuarios.razor",
+              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Pages\\Usuarios.razor",
+              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Pages\\Usuarios.razor",
+              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Pages\\Usuarios.razor",
+              "RelativeToolTip": "InvitacionesWeb.Client\\Pages\\Usuarios.razor",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-13T22:05:32.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.razor",
+              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Pages\\Login.razor",
+              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Pages\\Login.razor",
+              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Pages\\Login.razor",
+              "RelativeToolTip": "InvitacionesWeb.Client\\Pages\\Login.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-13T22:05:24.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\appsettings.json",
               "RelativeDocumentMoniker": "InvitacionesWeb\\appsettings.json",
               "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\appsettings.json",
               "RelativeToolTip": "InvitacionesWeb\\appsettings.json",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-06-13T20:35:18.802Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 10,
               "Title": "AuditLog.cs",
               "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Model\\AuditLog.cs",
               "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Model\\AuditLog.cs",
@@ -76,7 +166,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 11,
               "Title": "AuditLogRequest.cs",
               "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Model\\AuditLogRequest.cs",
               "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Model\\AuditLogRequest.cs",
@@ -89,33 +179,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "DataService.cs",
-              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Controller\\DataService.cs",
-              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Controller\\DataService.cs",
-              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Controller\\DataService.cs",
-              "RelativeToolTip": "InvitacionesWeb.Client\\Controller\\DataService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIcAAABRAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-13T20:06:10.176Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "AuditLogClientService.cs",
-              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Controller\\AuditLogClientService.cs",
-              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Controller\\AuditLogClientService.cs",
-              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Controller\\AuditLogClientService.cs",
-              "RelativeToolTip": "InvitacionesWeb.Client\\Controller\\AuditLogClientService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-13T20:04:42.01Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 9,
               "Title": "AuditLogController.cs",
               "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\Controller\\AuditLogController.cs",
               "RelativeDocumentMoniker": "InvitacionesWeb\\Controller\\AuditLogController.cs",
@@ -128,41 +192,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Program.cs",
               "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Program.cs",
               "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Program.cs",
               "RelativeToolTip": "InvitacionesWeb.Client\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswCAAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-06-13T19:59:51.864Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\Program.cs",
               "RelativeDocumentMoniker": "InvitacionesWeb\\Program.cs",
               "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\Program.cs",
               "RelativeToolTip": "InvitacionesWeb\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAGQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-06-13T18:56:45.423Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ClienteController.cs",
-              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\Controller\\ClienteController.cs",
-              "RelativeDocumentMoniker": "InvitacionesWeb\\Controller\\ClienteController.cs",
-              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\Controller\\ClienteController.cs",
-              "RelativeToolTip": "InvitacionesWeb\\Controller\\ClienteController.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-13T18:48:30.298Z",
               "EditorCaption": ""
             }
           ]

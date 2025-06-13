@@ -2,6 +2,7 @@
 @using InvitacionesWeb.Client.Componentes.Modals
 @using Microsoft.AspNetCore.Components.Authorization
 @inject DataService DataService
+@using Blazored.Toast.Configuration
 
 <CascadingAuthenticationState>
 <div class="page">
@@ -16,6 +17,7 @@
         </div>
 
             <article class="content px-0">
+             <BlazoredToasts IconType="IconType.FontAwesome" Timeout="5"  SuccessIcon="fa fa-thumbs-up" />
             <OnError />
             <ProcessingModal />
             <Detalles/>

@@ -1,3 +1,4 @@
+using Blazored.Toast;
 using InvitacionesWeb.Client.Controller;
 using InvitacionesWeb.Client.Model.Modal;
 using Microsoft.AspNetCore.Components.Authorization;
@@ -29,8 +30,8 @@ namespace InvitacionesWeb.Client
             builder.Services.AddSingleton<ErrorService>();
             builder.Services.AddSingleton<DetallesService>();
             builder.Services.AddSingleton<FormService>();
+            builder.Services.AddBlazoredToast();
 
-       
             await builder.Build().RunAsync();
         }
     }
