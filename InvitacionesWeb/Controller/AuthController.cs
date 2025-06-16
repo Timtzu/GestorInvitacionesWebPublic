@@ -10,7 +10,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace InvitacionesWeb.Controller
 {
-    [Authorize(Policy = "AdminOnly")]
+    [Authorize(Policy = "AllUsers")]
     [Route("api/[controller]")]
     [ApiController]
     public class AuthController : ControllerBase
@@ -53,7 +53,7 @@ namespace InvitacionesWeb.Controller
 
             return Ok(new { Token = token });
         }
-
+        [Authorize(Policy = "AdminOnly")]
         [HttpPost("register")]
         public async Task<IActionResult> Register([FromBody] Usuario usuario)
         {
@@ -81,7 +81,7 @@ namespace InvitacionesWeb.Controller
 
             return Ok(new { Message = "User registered successfully", Username = usuario.NombreUsuario });
         }
-
+        [Authorize(Policy = "AdminOnly")]
         [HttpGet]
         public async Task<ActionResult<List<Usuario>>> GetAll()
         {
@@ -89,8 +89,8 @@ namespace InvitacionesWeb.Controller
             return Ok(Usuarios);
         }
 
+        
         [HttpPost("logout")]
-        [Authorize]
         public IActionResult Logout()
         {
             Response.Cookies.Delete("auth_token");
@@ -98,6 +98,7 @@ namespace InvitacionesWeb.Controller
         }
 
         // GET by ID
+        [Authorize(Policy = "AdminOnly")]
         [HttpGet("{id}")]
         public async Task<ActionResult> GetById(string id)
         {
@@ -107,6 +108,7 @@ namespace InvitacionesWeb.Controller
         }
 
         // PUT (Update)
+        [Authorize(Policy = "AdminOnly")]
         [HttpPut("{id}")]
         public async Task<ActionResult> Update(string id, [FromBody] Usuario usuario)
         {
@@ -128,6 +130,7 @@ namespace InvitacionesWeb.Controller
         }
 
         // DELETE
+        [Authorize(Policy = "AdminOnly")]
         [HttpDelete("{id}")]
         public async Task<ActionResult> Delete(string id)
         {
@@ -136,7 +139,7 @@ namespace InvitacionesWeb.Controller
             await _usuarioRepository.DeleteAsync(id);
             return NoContent();
         }
-        [Authorize]
+        
         [HttpGet("user-claims")]
         public IActionResult GetUserClaims()
         {

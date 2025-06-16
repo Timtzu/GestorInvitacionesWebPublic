@@ -457,3 +457,8 @@ C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\staticwebassets.build.json
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\staticwebassets.build.json
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\staticwebassets.build.json

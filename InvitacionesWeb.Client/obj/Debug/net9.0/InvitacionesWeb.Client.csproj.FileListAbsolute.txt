@@ -218,6 +218,8 @@ C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\icudt_CJK.tjcz0u77k5.dat
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\icudt_EFIGS.tptq2av103.dat
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\icudt_no_CJK.lfu7j35m59.dat
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\InvitacionesWeb.Client.7ibw6b91ss.wasm
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\InvitacionesWeb.Client.zr3bmoixu1.pdb
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\blazor.boot.json
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\blazor.webassembly.js.gz
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\Blazored.Toast.4gbrhkrum5.wasm.gz
@@ -439,6 +441,8 @@ C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\icudt_CJK.tjcz0u77k5.dat.gz
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\icudt_EFIGS.tptq2av103.dat.gz
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\icudt_no_CJK.lfu7j35m59.dat.gz
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\InvitacionesWeb.Client.7ibw6b91ss.wasm.gz
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\InvitacionesWeb.Client.zr3bmoixu1.pdb.gz
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\blazor.boot.json.gz
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\InvitacionesWeb.Client.staticwebassets.runtime.json
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\InvitacionesWeb.Client.staticwebassets.endpoints.json
@@ -1215,6 +1219,9 @@ C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\compressed\lriqbk6sb9-tjcz0u77k5.gz
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\compressed\2fkd3cl4p6-tptq2av103.gz
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\compressed\yukk7lckix-lfu7j35m59.gz
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\compressed\mlsvbixpwb-7ibw6b91ss.gz
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\compressed\gmz3t1zzbo-zr3bmoixu1.gz
+C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\compressed\7vohnm4fly-whuh09h8fe.gz
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\staticwebassets.build.json
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\staticwebassets.build.json.cache
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\staticwebassets.development.json
@@ -1225,10 +1232,3 @@ C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\refint\InvitacionesWeb.Client.dll
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\InvitacionesWeb.Client.pdb
 C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\ref\InvitacionesWeb.Client.dll
-C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\InvitacionesWeb.Client.2dkpngtoaw.wasm
-C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\InvitacionesWeb.Client.7oj68ltsi5.pdb
-C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\InvitacionesWeb.Client.2dkpngtoaw.wasm.gz
-C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\bin\Debug\net9.0\wwwroot\_framework\InvitacionesWeb.Client.7oj68ltsi5.pdb.gz
-C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\compressed\mlsvbixpwb-2dkpngtoaw.gz
-C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\compressed\gmz3t1zzbo-7oj68ltsi5.gz
-C:\Users\erick\source\repos\InvitacionesWeb\InvitacionesWeb.Client\obj\Debug\net9.0\compressed\7vohnm4fly-2frahczplk.gz
