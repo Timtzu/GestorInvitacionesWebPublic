@@ -15,14 +15,13 @@
         <div class="top-row px-4">
                 <a @onclick="logingOut" href="javascript:void(0)" >Logout</a>
         </div>
-
+            
             <article class="content px-0">
              <BlazoredToasts IconType="IconType.FontAwesome" Timeout="5"  SuccessIcon="fa fa-thumbs-up" />
-            <OnError />
-            <ProcessingModal />
-            <Detalles/>
+                <OnError />
+                <ProcessingModal />
+                <Detalles />
             
-
             @Body
         </article>
     </main>

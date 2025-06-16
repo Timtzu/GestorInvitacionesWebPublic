@@ -3,24 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|solutionrelative:invitacionesweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\componentes\\empleadoform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\componentes\\empleadoform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\componentes\\buttons\\addbtn.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\componentes\\buttons\\addbtn.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\componentes\\modals\\detalles.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\componentes\\modals\\detalles.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\componentes\\buttons\\searchbtn.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\componentes\\buttons\\searchbtn.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\componentes\\modals\\processingmodal.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\componentes\\modals\\processingmodal.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|solutionrelative:invitacionesweb\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\pages\\clientes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\pages\\clientes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\componentes\\modals\\onerror.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\componentes\\modals\\onerror.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb.client\\componentes\\empleadocard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABA0F292-764E-4657-B7DC-5B32B7C3E84B}|InvitacionesWeb.Client\\InvitacionesWeb.Client.csproj|solutionrelative:invitacionesweb.client\\componentes\\empleadocard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,72 +34,84 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "InvitacionesWeb\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\Properties\\launchSettings.json",
-              "RelativeToolTip": "InvitacionesWeb\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-06-15T00:47:40.71Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\appsettings.json",
-              "RelativeDocumentMoniker": "InvitacionesWeb\\appsettings.json",
-              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\appsettings.json",
-              "RelativeToolTip": "InvitacionesWeb\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-06-15T00:45:02.888Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Addbtn.razor",
-              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\buttons\\Addbtn.razor",
-              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Componentes\\buttons\\Addbtn.razor",
-              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\buttons\\Addbtn.razor",
-              "RelativeToolTip": "InvitacionesWeb.Client\\Componentes\\buttons\\Addbtn.razor",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAADYAAAAFAAAAAAAAAA==",
+              "Title": "EmpleadoForm.razor",
+              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\EmpleadoForm.razor",
+              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Componentes\\EmpleadoForm.razor",
+              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\EmpleadoForm.razor",
+              "RelativeToolTip": "InvitacionesWeb.Client\\Componentes\\EmpleadoForm.razor",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEQAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-15T00:32:03.557Z",
+              "WhenOpened": "2025-06-16T17:16:49.679Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Searchbtn.razor",
-              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\buttons\\Searchbtn.razor",
-              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Componentes\\buttons\\Searchbtn.razor",
-              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\buttons\\Searchbtn.razor",
-              "RelativeToolTip": "InvitacionesWeb.Client\\Componentes\\buttons\\Searchbtn.razor",
-              "ViewState": "AgIAAHYAAAAAAAAAAAAAAIgAAAATAAAAAAAAAA==",
+              "Title": "ProcessingModal.razor",
+              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\Modals\\ProcessingModal.razor",
+              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Componentes\\Modals\\ProcessingModal.razor",
+              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\Modals\\ProcessingModal.razor",
+              "RelativeToolTip": "InvitacionesWeb.Client\\Componentes\\Modals\\ProcessingModal.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-15T00:30:59.266Z",
+              "WhenOpened": "2025-06-16T17:04:37.928Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Clientes.razor",
-              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Pages\\Clientes.razor",
-              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Pages\\Clientes.razor",
-              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Pages\\Clientes.razor",
-              "RelativeToolTip": "InvitacionesWeb.Client\\Pages\\Clientes.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAABAAAAAAAAAA==",
+              "Title": "OnError.razor",
+              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\Modals\\OnError.razor",
+              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Componentes\\Modals\\OnError.razor",
+              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\Modals\\OnError.razor",
+              "RelativeToolTip": "InvitacionesWeb.Client\\Componentes\\Modals\\OnError.razor",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-06-15T00:30:00.027Z",
+              "WhenOpened": "2025-06-16T17:04:24.747Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Detalles.razor",
+              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\Modals\\Detalles.razor",
+              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Componentes\\Modals\\Detalles.razor",
+              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\Modals\\Detalles.razor",
+              "RelativeToolTip": "InvitacionesWeb.Client\\Componentes\\Modals\\Detalles.razor",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T19:47:31.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "InvitacionesWeb.Client\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T20:58:48.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmpleadoCard.razor",
+              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\EmpleadoCard.razor",
+              "RelativeDocumentMoniker": "InvitacionesWeb.Client\\Componentes\\EmpleadoCard.razor",
+              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb.Client\\Componentes\\EmpleadoCard.razor",
+              "RelativeToolTip": "InvitacionesWeb.Client\\Componentes\\EmpleadoCard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T20:47:56.067Z"
             }
           ]
         }
