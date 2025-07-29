@@ -37,11 +37,7 @@ namespace InvitacionesWeb
             builder.Services.AddSingleton<IMongoRepository<AuditLog>, AuditRepository>();
             builder.Services.AddSingleton<IJwtService, JwtService>();
 
-            builder.Services.AddSingleton<UsuarioRepository>();
-            builder.Services.AddSingleton<EmpleadoRepository>();
-            builder.Services.AddSingleton<InvitacionesRepository>();
-            builder.Services.AddSingleton<ClienteRepository>();
-            builder.Services.AddSingleton<AuditRepository>();
+           
             builder.Services.AddSingleton<IGoogleDriveService, GoogleDriveService>();
             builder.Services.AddHttpContextAccessor();
             builder.Services.AddAuthentication(options =>
@@ -87,7 +83,6 @@ namespace InvitacionesWeb
                     policy.RequireClaim(ClaimTypes.Role, "regular", "admin"));
             });
             // Register HttpClient for server-side prerendering
-            builder.Services.AddHttpClient();
             builder.Services.AddScoped<InvitacionesWeb.Client.Controller.CustomAuthStateProvider>();
             builder.Services.AddScoped<Microsoft.AspNetCore.Components.Authorization.AuthenticationStateProvider>(sp => sp.GetRequiredService<InvitacionesWeb.Client.Controller.CustomAuthStateProvider>());
             // Register other services as singletons, matching client-side
@@ -106,8 +101,6 @@ namespace InvitacionesWeb
                     .Build();
                 options.Filters.Add(new AuthorizeFilter(policy));
             });
-            builder.Services.AddControllers();
-
             builder.Services.AddHttpClient();
             var app = builder.Build();
 
