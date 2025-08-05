@@ -25,13 +25,13 @@ namespace InvitacionesWeb.Controller
         [HttpPost("empleado")]
         public async Task<IActionResult> UploadEmpleadoImage(IFormFile image)
         {
-            return await UploadImage(image, "174xYGDmk79VTDBQl_3grT1luO6eseu7R"); // Replace with your actual Empleados folder ID
+            return await UploadImage(image, "1Eof2leClQiTKAq8CXETRK19LjyZ8dqaK"); // Replace with your actual Empleados folder ID
         }
 
         [HttpPost("invitacion")]
         public async Task<IActionResult> UploadInvitacionImage(IFormFile image)
         {
-            return await UploadImage(image, "1e5EXVeJEnAHgB_qDrwAj_2hNZgqDINI5"); // Replace with your actual Clientes folder ID
+            return await UploadImage(image, "1HZNwdV4OYvZGqR4mbELC1aJdAu74GKix"); // Replace with your actual Clientes folder ID
         }
        
         [HttpDelete("eliminarArchivo/{idFile}")]
@@ -59,7 +59,7 @@ namespace InvitacionesWeb.Controller
         [HttpPost("screenshot/invitacion")]
         public async Task<IActionResult> TakeScreenShotInvitacion([FromBody] ScreenshotRequest request)
         {
-            return await UploadScreenshot(request.Url, "1e5EXVeJEnAHgB_qDrwAj_2hNZgqDINI5");
+            return await UploadScreenshot(request.Url, "1HZNwdV4OYvZGqR4mbELC1aJdAu74GKix");
         }
         [HttpPost("screenshot")] // Nuevo endpoint para subir screenshots
     public async Task<IActionResult> UploadScreenshot(string url, string folderId)

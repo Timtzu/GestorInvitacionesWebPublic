@@ -36,32 +36,34 @@ namespace InvitacionesWeb.GoogleService
                 };
 
                 var request = _driveService.Files.Create(fileMetadata, imageStream, contentType);
-                request.SupportsAllDrives = true; // Enable shared drive support
+                request.SupportsAllDrives = true; // Soporte para unidades compartidas
                 request.Fields = "id, name";
 
-                var c = await request.UploadAsync();
+                var uploadResult = await request.UploadAsync();
 
-                // Check for upload errors
-                if (c.Exception != null)
+                // Verificar errores de subida
+                if (uploadResult.Exception != null)
                 {
-                    throw new Exception($"Upload failed: {c.Exception.Message}", c.Exception);
+                    throw new Exception($"Fallo al subir: {uploadResult.Exception.Message}", uploadResult.Exception);
                 }
 
-                // Check if ResponseBody is null (known issue with service accounts)
+                // Verificar si se obtuvo el ID del archivo
                 if (request.ResponseBody?.Id != null)
                 {
                     var fileId = request.ResponseBody.Id;
-                    // Set permissions to anyone with link can view
-                    var permission = new Permission { Type = "anyone", Role = "reader" };
-                    await _driveService.Permissions.Create(permission, fileId).ExecuteAsync();
+                    // Establecer permisos para "cualquiera con el enlace puede ver"
+                    /*var permission = new Permission { Type = "anyone", Role = "reader" };
+                    var permissionRequest = _driveService.Permissions.Create(permission, fileId);
+                    permissionRequest.SupportsAllDrives = true; // Asegurar soporte para unidades compartidas
+                    await permissionRequest.ExecuteAsync();*/
                     return fileId;
                 }
                 else
                 {
-                    // Workaround: List files in the folder to find the uploaded file
+                    // Solución alternativa: listar archivos en la carpeta
                     var listRequest = _driveService.Files.List();
                     listRequest.Q = $"'{folderId}' in parents and name = '{fileName}' and trashed = false";
-                    listRequest.Spaces = "drive"; // Explicitly specify drive space
+                    listRequest.Spaces = "drive";
                     listRequest.SupportsAllDrives = true;
                     listRequest.Fields = "files(id, name)";
                     var response = await listRequest.ExecuteAsync();
@@ -70,24 +72,21 @@ namespace InvitacionesWeb.GoogleService
                     if (uploadedFile != null)
                     {
                         var fileId = uploadedFile.Id;
-                        // Set permissions to anyone with link can view
-                        var permission = new Permission { Type = "anyone", Role = "reader" };
-                        await _driveService.Permissions.Create(permission, fileId).ExecuteAsync();
+                        /*var permission = new Permission { Type = "anyone", Role = "reader" };
+                        var permissionRequest = _driveService.Permissions.Create(permission, fileId);
+                        permissionRequest.SupportsAllDrives = true; // Asegurar soporte para unidades compartidas
+                        await permissionRequest.ExecuteAsync();*/
                         return fileId;
                     }
                     else
                     {
-                        throw new Exception($"File '{fileName}' not found in shared drive after upload.");
+                        throw new Exception($"Archivo '{fileName}' no encontrado en la unidad compartida tras la subida.");
                     }
                 }
             }
-            catch (Google.GoogleApiException ex)
-            {
-                throw new Exception($"Google Drive API error: {ex.Message}", ex);
-            }
             catch (Exception ex)
             {
-                throw new Exception($"Error uploading file to Google Drive: {ex.Message}", ex);
+                throw new Exception("Error al subir la imagen a Google Drive", ex);
             }
         }
 
