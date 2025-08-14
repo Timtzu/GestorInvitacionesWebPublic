@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb\\utils\\capturadorsitios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|solutionrelative:invitacionesweb\\utils\\capturadorsitios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb\\googleservice\\igoogledriveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|solutionrelative:invitacionesweb\\googleservice\\igoogledriveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -15,16 +19,8 @@
       "RelativeMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|solutionrelative:invitacionesweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb\\secure-folder\\service-account.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|solutionrelative:invitacionesweb\\secure-folder\\service-account.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|solutionrelative:invitacionesweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|c:\\users\\erick\\source\\repos\\invitacionesweb\\invitacionesweb\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{7C2815DA-CFEA-47B5-BC9C-C021F382DF53}|InvitacionesWeb\\InvitacionesWeb.csproj|solutionrelative:invitacionesweb\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -39,40 +35,40 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "CapturadorSitios.cs",
+              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\Utils\\CapturadorSitios.cs",
+              "RelativeDocumentMoniker": "InvitacionesWeb\\Utils\\CapturadorSitios.cs",
+              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\Utils\\CapturadorSitios.cs",
+              "RelativeToolTip": "InvitacionesWeb\\Utils\\CapturadorSitios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T17:21:54.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "IGoogleDriveService.cs",
               "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\GoogleService\\IGoogleDriveService.cs",
               "RelativeDocumentMoniker": "InvitacionesWeb\\GoogleService\\IGoogleDriveService.cs",
               "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\GoogleService\\IGoogleDriveService.cs",
               "RelativeToolTip": "InvitacionesWeb\\GoogleService\\IGoogleDriveService.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAAAFYAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAFYAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-05T20:19:12.392Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "ImageUploadController.cs",
               "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\Controller\\ImageUploadController.cs",
               "RelativeDocumentMoniker": "InvitacionesWeb\\Controller\\ImageUploadController.cs",
               "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\Controller\\ImageUploadController.cs",
               "RelativeToolTip": "InvitacionesWeb\\Controller\\ImageUploadController.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAcwAwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-05T20:11:49.414Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "service-account.json",
-              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\secure-folder\\service-account.json",
-              "RelativeDocumentMoniker": "InvitacionesWeb\\secure-folder\\service-account.json",
-              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\secure-folder\\service-account.json",
-              "RelativeToolTip": "InvitacionesWeb\\secure-folder\\service-account.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-05T18:51:52.261Z",
               "EditorCaption": ""
             },
             {
@@ -89,28 +85,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\appsettings.json",
               "RelativeDocumentMoniker": "InvitacionesWeb\\appsettings.json",
               "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\appsettings.json",
               "RelativeToolTip": "InvitacionesWeb\\appsettings.json",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-07-29T19:31:22.259Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "InvitacionesWeb\\appsettings.Development.json",
-              "ToolTip": "C:\\Users\\erick\\source\\repos\\InvitacionesWeb\\InvitacionesWeb\\appsettings.Development.json",
-              "RelativeToolTip": "InvitacionesWeb\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-07-29T19:31:20.113Z"
             }
           ]
         }

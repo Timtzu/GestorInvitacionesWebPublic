@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InvitacionesWeb")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0985d666bd8e839957890ffa3a3362a1a10a5121")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5b8adedfe5b29b7047bc44a87ec9ba8fd2da41f7")]
 [assembly: System.Reflection.AssemblyProductAttribute("InvitacionesWeb")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InvitacionesWeb")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

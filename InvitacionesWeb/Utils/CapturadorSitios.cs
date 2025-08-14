@@ -15,8 +15,9 @@ public class CapturadorSitios
     {
         try
         {
-            var accessKey = "EFR_sR1DeaxgHQ";
-            var secretKey = "o5CWlBolEYFbmQ";
+            //entra a https://screenshotone.com/ y genera tus llaves
+            var accessKey = "aqui va la llave de acceso";
+            var secretKey = "Llave Secreta";
 
            
 
